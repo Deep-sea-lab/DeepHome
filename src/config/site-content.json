@@ -54,7 +54,7 @@
 			"order": 3
 		},
 		{
-			"id": "juejin",
+			"id": "bilibili",
 			"type": "bilibili",
 			"value": "https://space.bilibili.com/662154608",
 			"label": "",
@@ -68,14 +68,14 @@
 			"order": 1
 		},
 		{
-			"id": "button-1784193345556",
+			"id": "x",
 			"type": "x",
 			"value": "https://x.com/deep_sea_lab",
 			"label": "",
 			"order": 4
 		},
 		{
-			"id": "button-1784193456318",
+			"id": "qq",
 			"type": "qq",
 			"value": "3800907852",
 			"label": "",
