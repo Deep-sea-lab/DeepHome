@@ -12,7 +12,7 @@ type LikeButtonProps = {
 	delay?: number
 }
 
-const ENDPOINT = 'http://blog-likes.deep-sea.cc.cd/like'
+const ENDPOINT = 'https://blog-likes.deep-sea.cc.cd/like'
 
 export default function LikeButton({ slug = 'Deep-sea-lab', delay, className }: LikeButtonProps) {
 	slug = BLOG_SLUG_KEY + slug
