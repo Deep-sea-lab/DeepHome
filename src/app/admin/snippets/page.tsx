@@ -7,7 +7,7 @@ import { Plus, X } from 'lucide-react'
 import { DialogModal } from '@/components/dialog-modal'
 import { useAuthStore } from '@/hooks/use-auth'
 import { useConfigStore } from '@/app/(home)/stores/config-store'
-import initialList from './list.json'
+import initialList from '../../snippets/list.json'
 import { pushSnippets } from './services/push-snippets'
 import { Card } from '@/app/admin/_components/card'
 

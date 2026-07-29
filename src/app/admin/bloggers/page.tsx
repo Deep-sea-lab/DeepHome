@@ -7,7 +7,7 @@ import GridView, { type Blogger } from './grid-view'
 import CreateDialog from './components/create-dialog'
 import { pushBloggers } from './services/push-bloggers'
 import { useAuthStore } from '@/hooks/use-auth'
-import initialList from './list.json'
+import initialList from '../../bloggers/list.json'
 import type { AvatarItem } from './components/avatar-upload-dialog'
 import { Card } from '@/app/admin/_components/card'
 

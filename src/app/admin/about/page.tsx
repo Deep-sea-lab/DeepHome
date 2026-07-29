@@ -8,7 +8,7 @@ import { pushAbout, type AboutData } from './services/push-about'
 import { useAuthStore } from '@/hooks/use-auth'
 import LikeButton from '@/components/like-button'
 import GithubSVG from '@/svgs/github.svg'
-import initialData from './list.json'
+import initialData from '../../about/list.json'
 import { Card } from '@/app/admin/_components/card'
 
 export default function Page() {

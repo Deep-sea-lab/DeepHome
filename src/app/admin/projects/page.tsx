@@ -7,7 +7,7 @@ import { ProjectCard, type Project } from './components/project-card'
 import CreateDialog from './components/create-dialog'
 import { pushProjects } from './services/push-projects'
 import { useAuthStore } from '@/hooks/use-auth'
-import initialList from './list.json'
+import initialList from '../../projects/list.json'
 import type { ImageItem } from './components/image-upload-dialog'
 import { Card } from '@/app/admin/_components/card'
 

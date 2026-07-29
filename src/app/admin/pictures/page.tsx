@@ -3,7 +3,7 @@
 import { useState, useRef } from 'react'
 import { motion } from 'motion/react'
 import { toast } from 'sonner'
-import initialList from './list.json'
+import initialList from '../../pictures/list.json'
 import { RandomLayout } from './components/random-layout'
 import UploadDialog from './components/upload-dialog'
 import { pushPictures } from './services/push-pictures'
