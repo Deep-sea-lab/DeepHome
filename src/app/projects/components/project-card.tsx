@@ -153,7 +153,7 @@ export function ProjectCard({ project, isEditMode = false, onUpdate, onDelete }:
 				{localProject.description}
 			</p>
 
-			<div className='flex flex-wrap gap-2'>
+			<div className='mt-auto flex flex-wrap gap-2'>
 				{canEdit ? (
 					<>
 						<input
