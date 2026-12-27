@@ -42,7 +42,9 @@
 		min-height: 100vh;
 		margin: 0 auto;
 		transform: scale(0.92);
-		transform-origin: center center;
+		/* Anchor the zoom to the first viewport's center instead of the content center,
+		   otherwise taller pages push absolutely positioned cards (nav card) downwards. */
+		transform-origin: center 50vh;
 	}
 
 	input:focus,
