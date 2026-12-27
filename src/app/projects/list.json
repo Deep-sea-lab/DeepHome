@@ -9,5 +9,17 @@
 			"前端"
 		],
 		"github": "https://github.com/Deep-sea-lab/DeepFonts"
+	},
+	{
+		"name": "VCregistrar",
+		"year": 2026,
+		"image": "https://vcregistrar.vercel.app/favicon.ico",
+		"url": "https://vcregistrar.vercel.app/",
+		"description": "一个基于 Next.js 15 和 Auth.js v5 构建的集中式身份认证系统。支持 OAuth（GitHub、Microsoft Entra ID）以及安全的邮箱密码登录，并提供基于 JWT 的会话管理、限流防护、CSRF 保护、审计日志等生产级安全特性。十分优雅， 可能这辈子我都不会再重新维护.",
+		"tags": [
+			"后端",
+			"前端"
+		],
+		"github": "https://github.com/Deep-sea-lab/VCregistrar"
 	}
 ]
