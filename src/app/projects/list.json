@@ -1,1 +1,13 @@
-[]
+[
+	{
+		"name": " 深海CDN",
+		"year": 2026,
+		"image": "blob:https://deep-sea.cc.cd/101fadf8-98e9-4ae9-b626-2b038b6bc5dc",
+		"url": "https://fontscdn.deepsealab.cc.cd/",
+		"description": "深海字体服务——包含2000+免费可商用字体",
+		"tags": [
+			"前端"
+		],
+		"github": "https://github.com/Deep-sea-lab/DeepFonts"
+	}
+]
