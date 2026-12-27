@@ -21,5 +21,16 @@
 			"前端"
 		],
 		"github": "https://github.com/Deep-sea-lab/VCregistrar"
+	},
+	{
+		"name": "02Engine",
+		"year": 2025,
+		"image": "https://editor.02engine.org/favicon.ico",
+		"url": "https://www.02engine.org/",
+		"description": "Mod of Turbowarp.A faster, stronger, richer creative engine for hardcore.Powered by 0.2Studio.",
+		"tags": [
+			"前端"
+		],
+		"github": "https://github.com/02engine"
 	}
 ]
